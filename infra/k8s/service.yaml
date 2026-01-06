@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: epic-buck-b13548783d-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: epic-buck-b13548783d
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
